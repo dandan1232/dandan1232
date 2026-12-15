@@ -60,6 +60,7 @@ Click a card to view my projects.
 
 <!-- 卡片使用固定宽度和行内排版，在 GitHub 中随可用宽度自然换行。 -->
 <p align="left">
+  <a href="https://github.com/dandan1232/model-eval-lab"><img src="./assets/project-cards/model-eval-lab.jpg" width="270" alt="模型评测实验室 · Model Eval Lab：整理 23 组视觉生成任务，按模型归档已有作品，对照提示词逐项复查。" /></a>
   <a href="https://github.com/dandan1232/mai-recap"><img src="./assets/project-cards/mai-recap.jpg" width="270" alt="开发者大赛 · 麦迹 · mai-recap：把近期麦当劳点餐记录变成五页回顾与分享卡。支持网页查询和本地生成，让饭点、门店与常点餐品留下一份回忆。" /></a>
   <a href="https://github.com/dandan1232/transformer-layerscape"><img src="./assets/project-cards/layerscape.jpg" width="270" alt="层境 · LayerScape：用中文课程、二维计算图和三维模型，逐步看懂 Transformer，也能在浏览器里运行真实模型。" /></a>
   <a href="https://github.com/dandan1232/NarratorAI"><img src="./assets/project-cards/narratorai.jpg" width="270" alt="声悦 · NarratorAI：探索有记忆、有性格、会成长的 AI 陪伴。角色信息、关系变化与跨会话记忆，随着每次对话逐步积累。" /></a>
@@ -68,13 +69,13 @@ Click a card to view my projects.
   <a href="https://github.com/SparkAgentForge/flowguard-ai/tree/main"><img src="./assets/project-cards/flowguard.jpg" width="270" alt="黑客松 · FlowGuard AI：对照标准操作流程审查装配视频，逐步保存证据。发现漏装或证据不足后，串联人工复核、返工与报告归档。" /></a>
   <a href="https://github.com/dandan1232/LearnSphere"><img src="./assets/project-cards/learnsphere.jpg" width="270" alt="LearnSphere：把技术文档和在线书籍变成章节测验。答题后查看评分、原文证据与 AI 讲解，把读过的知识真正记住。" /></a>
   <a href="https://github.com/dandan1232/CollabDocs"><img src="./assets/project-cards/collabdocs.jpg" width="270" alt="CollabDocs：面向多人实时协作与内容创作的在线文档工作室。把共同编辑和写作放在同一个空间，让想法一起生长。" /></a>
-  <a href="https://github.com/dandan1232/evidence-bureau"><img src="./assets/project-cards/evidence-bureau.jpg" width="270" alt="物证档案局：每件物品都藏着一个答案。在浏览器里观察 3D 物证、归档线索、串联证据，调查《消失的住客》。" /></a>
 </p>
 
 <details>
-<summary>展开更多项目（9 个）</summary>
+<summary>展开更多项目（10 个）</summary>
 
 <p align="left">
+  <a href="https://github.com/dandan1232/evidence-bureau"><img src="./assets/project-cards/evidence-bureau.jpg" width="270" alt="物证档案局：每件物品都藏着一个答案。在浏览器里观察 3D 物证、归档线索、串联证据，调查《消失的住客》。" /></a>
   <a href="https://github.com/dandan1232/JobTailor"><img src="./assets/project-cards/jobtailor.jpg" width="270" alt="JobTailor：对照目标岗位分析简历，给出有依据的修改建议。逐条确认采纳，再生成和导出，让每次修改都能核对。" /></a>
   <a href="https://github.com/dandan1232/ConvertKit"><img src="./assets/project-cards/convertkit.jpg" width="270" alt="ConvertKit：在浏览器本地完成文件格式转换，支持批量处理和 EPUB 导出。文件不上传服务器，打开就能使用。" /></a>
   <a href="https://github.com/dandan1232/Just-Like-This"><img src="./assets/project-cards/just-like-this.jpg" width="270" alt="那就这样吧：晚饭吃什么、买不买、敲木鱼……把日常决策与解压小工具放在一起，让生活轻松一点，也带一点冷幽默。" /></a>
@@ -93,12 +94,13 @@ Click a card to view my projects.
 
 | 项目 | 简介 | 入口 |
 | :--- | :--- | :--- |
+| 模型评测实验室 · Model Eval Lab | 收录 23 组视觉生成任务，按模型整理提示词、参考图与已有作品。 | [源码](https://github.com/dandan1232/model-eval-lab) · [评测笔记](https://dandan1232.github.io/notes/model-eval-lab.html) |
 | 麦迹 · mai-recap | 把近期麦当劳点餐记录变成五页回顾与分享卡。支持网页查询和本地生成，让饭点、门店与常点餐品留下一份回忆。 | [源码](https://github.com/dandan1232/mai-recap) · [在线体验 ↗](https://mai-recap.vercel.app/) |
 | 层境 · LayerScape | 用中文课程、二维计算图和三维模型，逐步看懂 Transformer，也能在浏览器里运行真实模型。 | [源码](https://github.com/dandan1232/transformer-layerscape) · [在线体验 ↗](https://tl.nianan.ggff.net/) |
 | 声悦 · NarratorAI | 探索有记忆、有性格、会成长的 AI 陪伴。角色信息、关系变化与跨会话记忆，随着每次对话逐步积累。 | [源码](https://github.com/dandan1232/NarratorAI) · [在线体验 ↗](https://narrator-ai-five.vercel.app/) |
 | 赛博小镇 · Cyber Town | 在像素办公室里和三位居民交谈。每位居民分别记下与你的对话，好感度也会随交流变化。 | [源码](https://github.com/dandan1232/cyber-town) · [在线试玩 ↗](https://cyber-town.vercel.app/) |
 | 小鲜知 · 智能到期提醒 | 管理食品保质期、证件、账单与纪念日。支持拍照识别、语音录入与微信订阅提醒，让重要日期不被遗忘。 | [源码](https://github.com/dandan1232/reminder-anything-uniapp) |
-| 黑客松 · FlowGuard AI | 对照标准操作流程审查装配视频，逐步保存证据。发现漏装或证据不足后，串联人工复核、返工与报告归档。 | [源码](https://github.com/SparkAgentForge/flowguard-ai/tree/main) |
+| 黑客松 · FlowGuard AI | 对照操作规程复核装配视频，区分疑似漏装和画面遮挡，保留返工前后的证据。 | [源码](https://github.com/SparkAgentForge/flowguard-ai/tree/main) · [项目复盘](https://dandan1232.github.io/notes/flowguard-video-evidence.html) |
 | LearnSphere | 把技术文档和在线书籍变成章节测验。答题后查看评分、原文证据与 AI 讲解，把读过的知识真正记住。 | [源码](https://github.com/dandan1232/LearnSphere) · [在线体验 ↗](https://learnsphere.nianan.ggff.net/) |
 | CollabDocs | 面向多人实时协作与内容创作的在线文档工作室。把共同编辑和写作放在同一个空间，让想法一起生长。 | [源码](https://github.com/dandan1232/CollabDocs) · [在线体验 ↗](https://collabdoc.nianan.ggff.net/) |
 | 物证档案局 | 每件物品都藏着一个答案。在浏览器里观察 3D 物证、归档线索、串联证据，调查《消失的住客》。 | [源码](https://github.com/dandan1232/evidence-bureau) |
@@ -122,9 +124,9 @@ Click a card to view my projects.
 | **前端开发** | Vue.js · React · Next.js · Vite |
 | **后端开发** | FastAPI · Spring Boot · Node.js · API Integration |
 | **数据库与存储** | PostgreSQL · MySQL · Neo4j · OceanBase · 向量数据库 · IndexedDB |
-| **AI 开发** | FastGPT · LangChain · Transformers · spaCy · AI Agent Workflows · Digital Human Applications |
+| **AI 开发** | FastGPT · QwenPaw · LangChain · Transformers · spaCy · AI Agent Workflows · Digital Human Applications |
 | **RAG 与知识图谱** | RAG · GraphRAG · LightRAG · Embedding · Reranking · BGE-M3 · BGE Reranker |
-| **实时协作** | WebSocket · Tiptap · Yjs |
+| **实时交互** | SSE · WebSocket · Tiptap · Yjs |
 | **3D 可视化** | Three.js · React Three Fiber |
 | **小程序开发** | uni-app · Vue 3 · 微信小程序 API · 微信云开发 |
 | **开发与部署** | Git · Linux / WSL · Docker · Docker Compose · GitHub Actions |
@@ -133,13 +135,17 @@ Click a card to view my projects.
 
 ---
 
-## 🌿 Areas I’m Currently Exploring
+## 专项技能与工程笔记
 
-- 🚀 Passionate about AI, Knowledge Graphs, and RAG systems
-- 🌱 Continuously improving my system design and distributed systems skills
-- 🤖 Currently building digital human solutions for Computex, including interactive exhibition experiences and AI digital business cards
-- ✈️ Inspired by travel, exploration, and the intersection of technology and real-world experiences
-- 🤝 Excited to share my learning journey and collaborate with awesome people
+| 专项技能 | 实际问题与做法 |
+| :--- | :--- |
+| 模型评测 | [同一道题，三份作品怎么比？](https://dandan1232.github.io/notes/model-eval-lab.html) 分开记录能否运行、是否符合要求和主观偏好。 |
+| 智能体工作流 | [FastGPT 与 QwenPaw 的文件交付](https://dandan1232.github.io/notes/fastgpt-qwenpaw-file-delivery.html) 按调用编号匹配工具结果，分别检查文件检索与下载权限。 |
+| 视频复核 | [FlowGuard AI 如何区分漏装和遮挡](https://dandan1232.github.io/notes/flowguard-video-evidence.html) 把步骤、视频片段和人工复核决定保存在同一张工单里。 |
+| 模型部署 | [Open-Jev 与 Intern-Decision 的首次推理](https://dandan1232.github.io/notes/decision-model-inference-checks.html) 核对权重和编译依赖，用正反两道题验收请求。 |
+| 知识库排障 | [OceanBase 向量索引内存不足](https://dandan1232.github.io/notes/oceanbase-vector-index-memory.html) 从实例上限查到租户实际额度，再回到原任务验证。 |
+
+[浏览全部技术笔记 ↗](https://dandan1232.github.io/notes/)
 
 ---
 
