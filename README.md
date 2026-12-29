@@ -56,7 +56,15 @@
 
 ## Project Collection
 
-Click a card to view my projects.
+### Try a project in your browser
+
+| What would you like to do? | Try it | Explore the code |
+| --- | --- | --- |
+| Solve a sticky-note mystery and name the office cat | [Cyber Town](https://cyber-town.vercel.app/) | [Source and screenshots](https://github.com/dandan1232/cyber-town#readme) |
+| Pick dinner by budget or spin a weighted wheel | [Just-Like-This](https://just-like-this.vercel.app/) | [Source and mobile preview](https://github.com/dandan1232/Just-Like-This#readme) |
+| Inspect the evidence in Room 407 | [Evidence Bureau](https://evidence-bureau.vercel.app/) | [Source and case guide](https://github.com/dandan1232/evidence-bureau#readme) |
+
+The cards below open the project repositories.
 
 <!-- 卡片使用固定宽度和行内排版，在 GitHub 中随可用宽度自然换行。 -->
 <p align="left">
